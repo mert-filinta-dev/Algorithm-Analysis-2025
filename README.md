@@ -1,11 +1,21 @@
-# Algorithm-Analysis-2025
+﻿# Algorithm-Analysis-2025
 
-Repository for my computer engineering university assignments and personal Python scripts.
+Clean reference implementations, complexity notes, and empirical benchmarks for Computer Engineering algorithm analysis coursework in pure Python.
 
-## Status
-This is a working archive, not a packaged project — assignments get added
-here as the term progresses rather than all at once. There's nothing to
-install or run yet; check back as coursework is committed.
+## Implemented Modules
+
+| Module | Algorithms | Time Complexity | Space |
+| :--- | :--- | :--- | :--- |
+| `algorithms/sorting.py` | Merge Sort, Median-of-Three QuickSort | $O(n \log n)$ avg | $O(n)$ |
+| `algorithms/graphs.py` | Breadth-First Search (BFS), Dijkstra Shortest Path | $O((V + E) \log V)$ | $O(V)$ |
+| `algorithms/dp.py` | 0/1 Knapsack (space-optimized), Longest Common Subsequence | $O(n \cdot W)$ / $O(nm)$ | $O(W)$ / $O(m)$ |
+
+## Usage & Tests
+
+```bash
+python benchmark.py
+pytest -q
+```
 
 ## License
-MIT
+Released under the [MIT License](LICENSE).
